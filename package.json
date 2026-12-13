@@ -1,0 +1,14 @@
+{
+  "name": "mft-arcade",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "MfT arcade — static game site + contracts",
+  "scripts": {
+    "test": "node contracts/test/ooze-escrow.test.mjs",
+    "compile": "solc --bin --abi --optimize contracts/OozeBattleEscrow.sol -o contracts/build"
+  },
+  "devDependencies": {
+    "ethers": "^6.13.0"
+  }
+}
